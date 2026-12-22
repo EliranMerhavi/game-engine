@@ -12,7 +12,7 @@ although its a hobby game engine and i know its missing a lot of important featu
 if you are interested in using this game engine you need to put in the folder dependencies/static-libs/ the follwing files:
 * glew32s.lib  (x64 version) [https://www.glfw.org/download]
 * glfw3.lib    (x64 version) [https://glew.sourceforge.net/]
-* OpenAL32.lib (x64 version)  [https://openal.org/downloads/]
+* OpenGL32.lib (x64 version)  [https://openal.org/downloads/]
 * sndfile.lib  (x64 version)  [https://github.com/libsndfile/libsndfile/releases/tag/1.2.2]
 
 and the following file to put in dependencies/shared-libs/
